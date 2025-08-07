@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Document</title>
+</head>
+<body>
+    <p id="hello"></p>
+    <p id="hola"></p>
+    <p id="bonjour"></p>
+    <script>
+        class Student{
+            constructor(name){
+                this.studentname = name;
+
+
+            }
+            static hello(){
+                return"hello";
+            }
+            static hola(x){
+                return "hola" + x.studentname;
+            }
+            bonjour(){
+                return "bonjour" + this.student;
+
+            }
+        }
+         const myname = new Student("CJ")
+
+        document.getElementById("hello").innerHTML = Student.hello();
+
+         document.getElementById("hola").innerHTML = myname.hola();
+
+          document.getElementById("bonjour").innerHTML = Student.bonjour(myname);
+    </script>
+</body>
+</html>
